@@ -1,0 +1,42 @@
+# 📖 Al-Qur'an Digital
+
+Al-Qur'an Digital adalah web app sederhana yang menampilkan daftar surah dan ayat menggunakan **Fetch API**. Project ini dibuat untuk latihan implementasi komunikasi backend melalui API, manipulasi DOM, serta penanganan event lanjutan dalam JavaScript.
+
+---
+
+## ✨ Features
+- ✅ Menampilkan semua daftar surah
+- ✅ Menampilkan detail ayat berdasarkan surah
+- ✅ Navigasi UI interaktif
+- ✅ Fetch data dari REST API
+
+---
+
+## 🧰 Teknologi yang digunakan
+- HTML
+- CSS
+- JavaScript (ES6+)
+- Fetch API
+- Quran API (SantriKoding)
+
+---
+
+## 🚀 Tujuan Pembelajaran
+Project ini dibangun berdasarkan materi dari sebuah e-book untuk:
+
+- Meningkatkan skill JavaScript modern
+- Memahami cara kerja Fetch API
+- Melatih manipulasi DOM
+- Mengelola event listener
+
+---
+
+## 📦 Instalasi & Cara Menjalankan
+```bash
+# Clone repository
+git clone https://github.com/username/nama-repo.git
+
+# Masuk ke folder
+cd nama-repo
+
+# Buka file index.html di browser
